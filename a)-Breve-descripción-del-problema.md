@@ -1,0 +1,3 @@
+Programar un manejador de versiones que registre los cambios efectuados en archivos de computadoras permitiendo la colaboración entre personas.
+Este manejador de versiones debe funcionar mediante una aplicación cliente en C++ en la cual se podrá acceder a las funciones mediante comandos de consola. 
+Se debe implementar un servidor que exponga una interfaz REST API que permite a la aplicación cliente enviar los comandos y los datos asociados.
